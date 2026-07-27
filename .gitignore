@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/vectorstores/
+data/registro_campanas.txt
+
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+langchain>=1.0,<2.0
+langchain-text-splitters>=1.0,<2.0
+# Las versiones 4.x soportan las claves de autorización actuales de AI Studio (AQ.).
+langchain-google-genai>=4.2,<5.0
+langchain-chroma>=1.0,<2.0
+chromadb==1.5.9
+python-dotenv>=1.0,<2.0
+pydantic>=2.8,<3.0
